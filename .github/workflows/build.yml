@@ -47,9 +47,28 @@ jobs:
         run: cmake --build build --parallel
 
       - name: Package QMOD
+        run: qpm qmod manifest
+
+      - name: Validate QMOD dependencies
         run: |
-          qpm qmod manifest
-          qpm qmod zip
+          python3 - <<'PY'
+          import json
+
+          with open("mod.json", encoding="utf-8") as manifest_file:
+              dependencies = json.load(manifest_file).get("dependencies", [])
+
+          dependency_ids = {dependency["id"] for dependency in dependencies}
+          if "config-utils" in dependency_ids:
+              raise SystemExit("config-utils is a build-time dependency and must not be in mod.json")
+
+          runtime_dependencies = {"beatsaber-hook", "paper2_scotland2", "bsml", "custom-types"}
+          for dependency in dependencies:
+              if dependency["id"] in runtime_dependencies and not dependency.get("downloadIfMissing"):
+                  raise SystemExit(f"Missing downloadIfMissing for {dependency['id']}")
+          PY
+
+      - name: Create QMOD archive
+        run: qpm qmod zip
 
       - name: Upload QMOD artifact
         uses: actions/upload-artifact@v4
