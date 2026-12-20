@@ -29,7 +29,7 @@ jobs:
         with:
           workflow_token: ${{ secrets.GITHUB_TOKEN }}
           restore: false
-          cache: true
+          cache: false
 
       - name: Restore QPM dependencies
         run: qpm restore
