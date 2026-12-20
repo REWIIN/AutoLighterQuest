@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Lauriethefish/QuestPatcher.QMod/refs/heads/main/QuestPatcher.QMod/Resources/qmod.schema.json",
+  "_QPVersion": "0.1.1",
+  "name": "AutoLighter",
+  "id": "${mod_id}",
+  "modloader": "Scotland2",
+  "author": "rewin",
+  "version": "${version}",
+  "packageId": "com.beatgames.beatsaber",
+  "packageVersion": "1.40.6_6407",
+  "description": "Adds restrained, beatmap-aware lighting events to maps with little or no lighting.",
+  "dependencies": [
+    {
+      "id": "beatsaber-hook",
+      "version": "^6.4.2",
+      "downloadIfMissing": "https://github.com/QuestPackageManager/beatsaber-hook/releases/download/v6.4.2/beatsaber-hook.qmod"
+    },
+    {
+      "id": "config-utils",
+      "version": "^2.0.3"
+    },
+    {
+      "id": "paper2_scotland2",
+      "version": "^4.6.4",
+      "downloadIfMissing": "https://github.com/Fernthedev/paperlog/releases/download/v4.6.4/paper2_scotland2.qmod"
+    },
+    {
+      "id": "bsml",
+      "version": "^0.4.53",
+      "downloadIfMissing": "https://github.com/bsq-ports/Quest-BSML/releases/download/v0.4.53/BSML.qmod"
+    }
+  ],
+  "modFiles": [],
+  "lateModFiles": [
+    "${binary}"
+  ],
+  "libraryFiles": [],
+  "fileCopies": [],
+  "copyExtensions": [],
+  "isLibrary": false
+}
