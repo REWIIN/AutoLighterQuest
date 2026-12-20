@@ -47,7 +47,9 @@ jobs:
         run: cmake --build build --parallel
 
       - name: Package QMOD
-        run: qpm qmod build
+        run: |
+          qpm qmod manifest
+          qpm qmod zip
 
       - name: Upload QMOD artifact
         uses: actions/upload-artifact@v4
