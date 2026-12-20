@@ -229,7 +229,7 @@ void GameplaySetupMenu(UnityEngine::GameObject* parent, bool firstActivation) {
         [](bool enabled) { getModConfig().OnlyWithoutLights.SetValue(enabled); }
     );
 
-    static const std::vector<std::string_view> modes{"Chill", "Dynamic", "Club", "Psycho"};
+    static std::vector<std::string_view> modes{"Chill", "Dynamic", "Club", "Psycho"};
     BSML::Lite::CreateDropdown(
         layout,
         "Intensity Mode",
@@ -238,7 +238,7 @@ void GameplaySetupMenu(UnityEngine::GameObject* parent, bool firstActivation) {
         [](StringW mode) { getModConfig().IntensityMode.SetValue(std::string(mode)); }
     );
 
-    static const std::vector<std::string_view> thresholds{"4", "8", "16", "32", "64", "128"};
+    static std::vector<std::string_view> thresholds{"4", "8", "16", "32", "64", "128"};
     BSML::Lite::CreateDropdown(
         layout,
         "Minimum light events",
