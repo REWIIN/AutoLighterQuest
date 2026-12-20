@@ -28,6 +28,11 @@
       "id": "bsml",
       "version": "^0.4.53",
       "downloadIfMissing": "https://github.com/bsq-ports/Quest-BSML/releases/download/v0.4.53/BSML.qmod"
+    },
+    {
+      "id": "custom-types",
+      "version": "^0.18.3",
+      "downloadIfMissing": "https://github.com/QuestPackageManager/Il2CppQuestTypePatching/releases/download/v0.18.3/CustomTypes.qmod"
     }
   ],
   "modFiles": [],
