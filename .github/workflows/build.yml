@@ -61,7 +61,7 @@ jobs:
           if "config-utils" in dependency_ids:
               raise SystemExit("config-utils is a build-time dependency and must not be in mod.json")
 
-          runtime_dependencies = {"beatsaber-hook", "paper2_scotland2", "bsml", "custom-types"}
+          runtime_dependencies = {"beatsaber-hook", "paper2_scotland2", "bsml", "custom-types", "tinyxml2"}
           for dependency in dependencies:
               if dependency["id"] in runtime_dependencies and not dependency.get("downloadIfMissing"):
                   raise SystemExit(f"Missing downloadIfMissing for {dependency['id']}")

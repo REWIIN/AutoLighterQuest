@@ -6,7 +6,7 @@
   "info": {
     "name": "AutoLighter",
     "id": "autolighter",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "additionalData": {
       "overrideSoName": "libautolighter.so",
       "cmake": true
@@ -56,6 +56,11 @@
     {
       "id": "custom-types",
       "versionRange": "^0.18.3",
+      "additionalData": {}
+    },
+    {
+      "id": "tinyxml2",
+      "versionRange": "^10.0.0",
       "additionalData": {}
     }
   ]

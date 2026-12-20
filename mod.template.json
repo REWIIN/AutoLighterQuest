@@ -29,6 +29,11 @@
       "id": "custom-types",
       "version": "^0.18.3",
       "downloadIfMissing": "https://github.com/QuestPackageManager/Il2CppQuestTypePatching/releases/download/v0.18.3/CustomTypes.qmod"
+    },
+    {
+      "id": "tinyxml2",
+      "version": "^10.0.0",
+      "downloadIfMissing": "https://github.com/MillzyDev/NDK-tinyxml2/releases/download/v10.0.0/tinyxml2.qmod"
     }
   ],
   "modFiles": [],
