@@ -23,7 +23,7 @@ extern "C" __attribute__((visibility("default"))) void setup(CModInfo& info) {
 }
 
 extern "C" __attribute__((visibility("default"))) void late_load() {
-    i2c::functions::initialize();
+    il2cpp_functions::Init();
 
     BSML::Init();
     AutoLighter::RegisterGameplaySetupTab();
