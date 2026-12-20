@@ -6,7 +6,7 @@
   "info": {
     "name": "AutoLighter",
     "id": "autolighter",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "additionalData": {
       "overrideSoName": "libautolighter.so",
       "cmake": true

@@ -3,6 +3,7 @@
 
 #include "bsml/shared/BSML.hpp"
 #include "beatsaber-hook/shared/utils/il2cpp-functions.hpp"
+#include "custom-types/shared/register.hpp"
 
 namespace {
 
@@ -25,6 +26,7 @@ extern "C" __attribute__((visibility("default"))) void setup(CModInfo& info) {
 extern "C" __attribute__((visibility("default"))) void late_load() {
     il2cpp_functions::Init();
 
+    custom_types::Register::AutoRegister();
     BSML::Init();
     AutoLighter::RegisterGameplaySetupTab();
     AutoLighter::InstallHooks();
