@@ -15,7 +15,6 @@
 #include "System/Collections/Generic/LinkedListNode_1.hpp"
 #include "UnityEngine/GameObject.hpp"
 #include "beatsaber-hook/shared/hooking.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
 #include "beatsaber-hook/shared/utils/il2cpp-utils.hpp"
 #include "bsml/shared/BSML.hpp"
 #include "bsml/shared/BSML-Lite/Creation/Layout.hpp"

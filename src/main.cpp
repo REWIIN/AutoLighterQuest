@@ -2,8 +2,7 @@
 #include "AutoLighter.hpp"
 
 #include "bsml/shared/BSML.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
-#include "beatsaber-hook/shared/hooking.hpp"
+#include "beatsaber-hook/shared/utils/il2cpp-functions.hpp"
 
 namespace {
 
