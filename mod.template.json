@@ -27,8 +27,8 @@
     },
     {
       "id": "custom-types",
-      "version": "=0.18.3",
-      "downloadIfMissing": "https://github.com/QuestPackageManager/Il2CppQuestTypePatching/releases/download/v0.18.3/CustomTypes.qmod"
+      "version": "=0.18.4",
+      "downloadIfMissing": "https://github.com/QuestPackageManager/Il2CppQuestTypePatching/releases/download/v0.18.4/CustomTypes.qmod"
     },
     {
       "id": "tinyxml2",

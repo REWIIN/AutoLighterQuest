@@ -63,6 +63,25 @@ jobs:
               raise SystemExit(f"AutoLighter imports Paperlog symbols missing from the packaged runtime: {missing}")
           PY
 
+      - name: Validate custom-types ABI
+        run: |
+          python3 - <<'PY'
+          import subprocess
+
+          def symbols(args):
+              output = subprocess.check_output(args, text=True)
+              return {line.split()[-1].split("@")[0] for line in output.splitlines() if line.split()}
+
+          mod_imports = symbols(["nm", "-D", "--undefined-only", "build/libautolighter.so"])
+          custom_types_exports = symbols(["nm", "-D", "--defined-only", "extern/libs/libcustom-types.so"])
+          custom_types_imports = {symbol for symbol in mod_imports if symbol.startswith("_ZN12custom_types")}
+          if not custom_types_imports:
+              raise SystemExit("AutoLighter has no custom-types imports to validate")
+          missing = sorted(custom_types_imports - custom_types_exports)
+          if missing:
+              raise SystemExit(f"AutoLighter imports custom-types symbols missing from the packaged runtime: {missing}")
+          PY
+
       - name: Package QMOD
         run: qpm qmod manifest
 

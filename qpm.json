@@ -6,7 +6,7 @@
   "info": {
     "name": "AutoLighter",
     "id": "autolighter",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "additionalData": {
       "overrideSoName": "libautolighter.so",
       "cmake": true
@@ -55,7 +55,7 @@
     },
     {
       "id": "custom-types",
-      "versionRange": "=0.18.3",
+      "versionRange": "=0.18.4",
       "additionalData": {}
     },
     {
