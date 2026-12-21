@@ -6,7 +6,7 @@
   "info": {
     "name": "AutoLighter",
     "id": "autolighter",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "additionalData": {
       "overrideSoName": "libautolighter.so",
       "cmake": true
@@ -23,12 +23,12 @@
   "dependencies": [
     {
       "id": "beatsaber-hook",
-      "versionRange": "^6.4.2",
+      "versionRange": "=6.4.2",
       "additionalData": {}
     },
     {
       "id": "scotland2",
-      "versionRange": "^0.1.6",
+      "versionRange": "=0.1.6",
       "additionalData": {
         "includeQmod": false
       }
@@ -40,27 +40,27 @@
     },
     {
       "id": "config-utils",
-      "versionRange": "^2.0.3",
+      "versionRange": "=2.0.3",
       "additionalData": {}
     },
     {
       "id": "paper2_scotland2",
-      "versionRange": "^4.6.4",
+      "versionRange": "=4.6.4",
       "additionalData": {}
     },
     {
       "id": "bsml",
-      "versionRange": "^0.4.53",
+      "versionRange": "=0.4.53",
       "additionalData": {}
     },
     {
       "id": "custom-types",
-      "versionRange": "^0.18.3",
+      "versionRange": "=0.18.3",
       "additionalData": {}
     },
     {
       "id": "tinyxml2",
-      "versionRange": "^10.0.0",
+      "versionRange": "=10.0.0",
       "additionalData": {}
     }
   ]

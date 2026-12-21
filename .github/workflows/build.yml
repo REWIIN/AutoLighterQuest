@@ -46,6 +46,23 @@ jobs:
       - name: Build native mod
         run: cmake --build build --parallel
 
+      - name: Validate Paperlog ABI
+        run: |
+          python3 - <<'PY'
+          import subprocess
+
+          def symbols(args):
+              output = subprocess.check_output(args, text=True)
+              return {line.split()[-1].split("@")[0] for line in output.splitlines() if line.split()}
+
+          mod_imports = symbols(["nm", "-D", "--undefined-only", "build/libautolighter.so"])
+          paper_exports = symbols(["nm", "-D", "--defined-only", "extern/libs/libpaper2_scotland2.so"])
+          paper_imports = {symbol for symbol in mod_imports if symbol.startswith("paper2_")}
+          missing = sorted(paper_imports - paper_exports)
+          if missing:
+              raise SystemExit(f"AutoLighter imports Paperlog symbols missing from the packaged runtime: {missing}")
+          PY
+
       - name: Package QMOD
         run: qpm qmod manifest
 
